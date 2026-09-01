@@ -22,6 +22,8 @@ alt	TK(LCURLY), NT(STMTS), TK(RCURLY)
 alt	TK(CST), NT(STMT)
 alt	NT(EXPR), TK(SEMI)
 alt	TK(SEMI)
+alt	TK(TRY), NT(STMT), TK(CATCH), NT(STMT)
+alt	TK(THROW), TK(SEMI)
 ),
 
 /* <stmts> ::= */ r(

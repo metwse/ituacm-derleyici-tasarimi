@@ -81,6 +81,7 @@ void bc_cli()
 					quit = ret == QUIT;
 
 					assert(ret != BREAK);
+					assert(ret != THROW && "yakalanmamış exception");
 
 					assert(rdesc_start(&p, NT_STMT) == 0);
 
@@ -140,7 +141,7 @@ enum stmt_meta bc_tw_eval_stmt(struct map *v, struct rdesc_node n)
 				if (ret == BREAK)
 					break;
 
-				if (ret == QUIT)
+				if (ret != VOID)
 					return ret;
 			}
 
@@ -159,7 +160,7 @@ enum stmt_meta bc_tw_eval_stmt(struct map *v, struct rdesc_node n)
 				if (ret == BREAK)
 					break;
 
-				if (ret == QUIT)
+				if (ret != VOID)
 					return ret;
 			}
 
@@ -186,28 +187,37 @@ enum stmt_meta bc_tw_eval_stmt(struct map *v, struct rdesc_node n)
 
 		case 10: /* ; */
 			return VOID;
+
+		case 11: /* try STMT catch STMT */
+			ret = bc_tw_eval_stmt(v, rchild(n, 1));
+
+			if (ret == THROW) {
+				bc_tw_eval_stmt(v, rchild(n, 3));
+				return VOID;
+			}
+
+			return ret;
 		}
+
+		case 12:
+			return THROW;
 
 		break;
 
 	case NT_STMTS:
-		switch (ralt_idx(n)) {
-		case 0:  /* <stmt> <stmts> */
+		if (ralt_idx(n) == 0) {
 			ret = bc_tw_eval_stmt(v, rchild(n, 0));
 
 			if (ret != VOID)
 				return ret;
 
 			return bc_tw_eval_stmt(v, rchild(n, 1));
-
-		default:  /* ε */
-			return VOID;
 		}
 
-		break;
+		return VOID;
 	}
 
-	assert(0); // GCOVR_EXCL_LINE: unreachable
+	assert(0);
 }
 //! [bc_tw_eval_stmt]
 

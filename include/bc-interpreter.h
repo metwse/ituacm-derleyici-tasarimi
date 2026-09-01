@@ -20,6 +20,7 @@ enum stmt_meta {
 	VOID,
 	BREAK,
 	QUIT,
+	THROW,
 };
 
 
