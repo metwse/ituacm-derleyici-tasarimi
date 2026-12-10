@@ -214,13 +214,13 @@ Grameri librdesc Makrolarına Dökmek</h1>
 <div class="fragment"><div class="line">rdesc_dump_cst(stdout, rdesc_get_root(&amp;<a class="code hl_struct" href="structparser.html">parser</a>), <a class="code hl_function" href="rdesc-parser_8h.html#af1198cab2f3cb32ed8414011fdacb28b">node_printer</a>);</div>
 <div class="ttc" id="ardesc-parser_8h_html_af1198cab2f3cb32ed8414011fdacb28b"><div class="ttname"><a href="rdesc-parser_8h.html#af1198cab2f3cb32ed8414011fdacb28b">node_printer</a></div><div class="ttdeci">void node_printer(FILE *out, struct rdesc_node node)</div><div class="ttdoc">[Gramer declaration]</div></div>
 </div><!-- fragment --><div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_rdesc-match.svg" width="902" height="639"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_rdesc-match.svg" width="948" height="639"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p>Bu CST'yi, left-associative çıkarma işlemine sahip olacak şekilde döndürmek için <code>rdesc_flip_left()</code> çağırmamız yeterli:</p>
 <div class="fragment"><div class="line">rdesc_flip_left(rdesc_get_root(&amp;<a class="code hl_struct" href="structparser.html">parser</a>), 0);</div>
 <div class="line"> </div>
 <div class="line">rdesc_dump_cst(stdout, rdesc_get_root(&amp;<a class="code hl_struct" href="structparser.html">parser</a>), <a class="code hl_function" href="rdesc-parser_8h.html#af1198cab2f3cb32ed8414011fdacb28b">node_printer</a>);</div>
 </div><!-- fragment --><div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_rdesc-match-flip.svg" width="790" height="639"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_rdesc-match-flip.svg" width="834" height="639"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p><code>rdesc_flip_left()</code> sonrası elimizde Left-Associative, matematiksel olarak doğru bir CST var. Sıradaki adım bu ağacı traverse etmek ve değerleri hesaplamak. Artık parsing ile evaluation'ı birbirinden tam olarak ayırmış olacağız.</p>
 <p>Ayrıca, <code>rdesc_dump_cst()</code> fonksiyonuna verdiğimiz <code><a class="el" href="rdesc-parser_8h.html#af1198cab2f3cb32ed8414011fdacb28b" title="[Gramer declaration]">node_printer()</a></code>'ın tanımını tek bir node'ı traverse etme örneği olarak verebiliriz, bir sonraki aşama olan <a class="el" href="treewalk_interpreter_page.html">Tree-Walk Interpreter</a>'da bu tarz şeyler yapacağız:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;rdesc/cst_macros.h&gt;</span></div>

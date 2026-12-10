@@ -1,5 +1,5 @@
 <map id="include/lexer.h" name="include/lexer.h">
-<area shape="rect" id="Node000001" title="Lexer" alt="" coords="5,5,121,31"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="26,79,101,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,31,66,65,61,65,61,31"/>
+<area shape="rect" id="Node000001" title="Lexer" alt="" coords="5,5,121,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="26,81,100,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,31,66,66,60,65,61,36"/>
 </map>

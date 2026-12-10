@@ -1,10 +1,10 @@
 <map id="include/lexer.h" name="include/lexer.h">
-<area shape="rect" id="Node000001" title="Lexer" alt="" coords="97,5,213,31"/>
-<area shape="rect" id="Node000002" href="$recursive-parser_8h.html" title="Top&#45;Down Parsing" alt="" coords="5,152,196,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,44,128,80,106,152,101,151,124,78,140,42"/>
-<area shape="rect" id="Node000003" href="$tokenizer_8h.html" title="Tokenizer" alt="" coords="138,79,282,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,40,203,77,199,80,171,43"/>
-<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="182,114,120,154,117,150,180,109"/>
-<area shape="rect" id="Node000004" href="$bc-grammar_8h.html" title="bc Grameri" alt="" coords="220,152,384,177"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="237,110,289,150,285,154,234,114"/>
+<area shape="rect" id="Node000001" title="Lexer" alt="" coords="97,5,212,33"/>
+<area shape="rect" id="Node000002" href="$recursive-parser_8h.html" title="Top&#45;Down Parsing" alt="" coords="5,157,195,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,45,128,82,105,158,101,155,123,80,139,49"/>
+<area shape="rect" id="Node000003" href="$tokenizer_8h.html" title="Tokenizer" alt="" coords="138,81,281,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,43,202,81,197,81,173,48"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="180,117,121,159,118,154,174,118"/>
+<area shape="rect" id="Node000004" href="$bc-grammar_8h.html" title="bc Grameri" alt="" coords="218,157,382,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="238,116,287,156,281,156,237,121"/>
 </map>

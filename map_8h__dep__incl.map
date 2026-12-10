@@ -1,12 +1,12 @@
 <map id="include/map.h" name="include/map.h">
-<area shape="rect" id="Node000001" title="Basit hashmap." alt="" coords="159,5,273,31"/>
-<area shape="rect" id="Node000002" href="$bc-interpreter_8h.html" title="bc Interpreter" alt="" coords="5,79,179,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,40,114,81,111,76,183,35"/>
-<area shape="rect" id="Node000003" href="$recursive-parser_8h.html" title="Top&#45;Down Parsing" alt="" coords="121,152,311,177"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,45,219,152,213,152,213,45"/>
-<area shape="rect" id="Node000004" href="$tokenizer_8h.html" title="Tokenizer" alt="" coords="253,79,397,104"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="246,36,309,76,306,81,244,40"/>
-<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="298,114,235,154,232,150,295,109"/>
-<area shape="rect" id="Node000005" href="$bc-grammar_8h.html" title="bc Grameri" alt="" coords="335,152,499,177"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="352,110,404,150,401,154,349,114"/>
+<area shape="rect" id="Node000001" title="Basit hashmap." alt="" coords="159,5,272,33"/>
+<area shape="rect" id="Node000002" href="$bc-interpreter_8h.html" title="bc Interpreter" alt="" coords="5,81,178,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,43,115,83,112,78,182,39"/>
+<area shape="rect" id="Node000003" href="$recursive-parser_8h.html" title="Top&#45;Down Parsing" alt="" coords="121,157,310,184"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,47,218,157,213,155,213,50"/>
+<area shape="rect" id="Node000004" href="$tokenizer_8h.html" title="Tokenizer" alt="" coords="253,81,396,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="248,39,308,80,303,81,247,45"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="295,117,236,159,234,154,290,118"/>
+<area shape="rect" id="Node000005" href="$bc-grammar_8h.html" title="bc Grameri" alt="" coords="334,157,497,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="354,116,402,157,397,156,352,121"/>
 </map>

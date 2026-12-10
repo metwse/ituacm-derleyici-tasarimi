@@ -79,10 +79,10 @@ $(function() {
 <div class="fragment"><div class="line"><span class="keywordflow">if</span> (x == -1)</div>
 <div class="line">    y = 2 + func();</div>
 </div><!-- fragment --> <div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_ast-if-stmt.svg" width="390" height="443"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_ast-if-stmt.svg" width="388" height="443"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p>Aslında epey kolay! Metin formundaki kodu <em>bir şekilde</em> ağaç yapısına dönüştürdüğümüzde değer hesaplamak için <em>tree traversal</em> yeterli oluyor! Peki, bu ağacı nasıl oluşturacağız? Asıl soruna geliyoruz: <em>lexing</em> ve sonrasında <em>parsing</em>.</p>
 <div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_inline_dotgraph_5.svg" width="486" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_inline_dotgraph_5.svg" width="483" height="68"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <h1><a class="anchor" id="front_end_lexical_analysis"></a>
 Lexical Analysis</h1>
 <p><em>String</em> üzerinde çalışmak genel olarak zor. Ağaca oturtma sürecinde bir sayının değeri, değişkenin ya da fonksiyonun ismi bizi ilgilendirmiyor. <em>Tokenizer</em> ile metin işleme sürecinde lexeme denilen syntax parçalarının anlamını çıkarırız. Mesela, <code>if (x == -1) y = 2;</code>i ele alalım.</p>
@@ -125,13 +125,13 @@ Lexical Analysis</h1>
 <div class="ttc" id="aunionseminfo_html"><div class="ttname"><a href="unionseminfo.html">seminfo</a></div><div class="ttdoc">[Tokenizer tanımı]</div><div class="ttdef"><b>Definition</b> <a href="tokenizer_8h_source.html#l00051">tokenizer.h:51</a></div></div>
 </div><!-- fragment --><p>Sadece <code>if</code> keyword'üne, sayılara ve isimlere odaklanacak olursak, aşağıdaki görseldeki <em>state machine'ler</em> metinden token üretme kurallarını uygulamaya yeterli olacaktır:</p>
 <div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_dfa-lexer.svg" width="374" height="328"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_dfa-lexer.svg" width="374" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p>Her bir token için 3 ayrı <em>state machine</em> başlatmak uygulanabilir değil. Tek bir <em>state machine</em> olacak şekilde yeniden düzenleme yapmamız gerekiyor. Bunu, yeni <em>starting state</em> ekleyip onu eski starting statelere <a href="https://en.wikipedia.org/wiki/Epsilon_transition"><em>epsilon transition</em></a> ile bağlayarak yapabiliriz:</p>
 <div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_nfa-lexer.svg" width="500" height="350"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_nfa-lexer.svg" width="507" height="359"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p>Ancak şu anda lexerimiz <a href="https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton"><em>nondeterministic finite state machine</em></a> (NFA) oldu. Bunun implementasyonunu (en azından doğrudan) yapmamız mümkün değil, <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton"><em>deterministic finite state macine</em></a> (DFA) oluşturmamız gerekiyor. DFA-NFA dönüşümleri bu dersin konusu değil, örneği gerçek lexer kütüphaneleri bu dönüşümü yaptığından kulak aşinalığı olsun diye veriyorum.</p>
 <div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_dfa-combined-lexer.svg" width="646" height="314"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<iframe scrolling="no" frameborder="0" src="dot_dfa-combined-lexer.svg" width="644" height="322"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <p>Tabii bugün elle bu kadar optimize edilmiş bir state macine kodlamayacağız. Sayı, identifier ve punctuation'ları metinden tokenize edecek bir lexer kodlamaya başlayalım: <a class="el" href="lexer_page.html">Lexer</a></p>
 <p>Alt sayfalar</p><ul>
 <li><a class="el" href="lexer_page.html">Lexer</a></li>
