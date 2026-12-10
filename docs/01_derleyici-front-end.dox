@@ -8,7 +8,7 @@ ifadeleri *expression tree* olarak göstermek ve o gösterimi *evaluate* etmek:
 @dotfile dot/ast-expr.dot
 
 Bu *expression tree* yapısını <a
-href="https://en.wikipedia.org/wiki/Tree_traversal#In-order,_LNR">*in-order
+href="https://en.wikipedia.org/wiki/Tree_traversal#Post-order,_LRN">*post-order
 traverse*</a> ederek sonucu bulabiliriz. Her seferinde karşımıza bu kadar basit
 gramer yapıları çıkacak değil. Yazılım dillerinde matematiksel ifadelerden başka
 yapılar da mevcut, örneğin aşağıdaki kod parçasını ağaca oturtmak istersek,
